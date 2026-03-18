@@ -1,0 +1,44 @@
+{
+  "Tasks": [
+    {
+      "Id": 1,
+      "Title": "לסדר את החדר",
+      "TaskDescription": "לאסוף בגדים, לסדר מיטה ולנקות אבק",
+      "PriorityId": 2,
+      "StatusId": 1,
+      "DueDate": "2026-03-20"
+    },
+    {
+      "Id": 2,
+      "Title": "להשקות את העציצים",
+      "TaskDescription": "לתת מים לכל הצמחים בבית",
+      "PriorityId": 1,
+      "StatusId": 1,
+      "DueDate": "2026-03-19"
+    },
+    {
+      "Id": 3,
+      "Title": "להכין ארוחת ערב",
+      "TaskDescription": "לבשל משהו טעים וקליל",
+      "PriorityId": 3,
+      "StatusId": 2,
+      "DueDate": "2026-03-18"
+    },
+    {
+      "Id": 4,
+      "Title": "לכבס בגדים",
+      "TaskDescription": "להפעיל מכונה ולתלות לייבוש",
+      "PriorityId": 2,
+      "StatusId": 1,
+      "DueDate": "2026-03-21"
+    },
+    {
+      "Id": 5,
+      "Title": "לנקות את המטבח",
+      "TaskDescription": "לשטוף כלים ולנקות משטחים",
+      "PriorityId": 3,
+      "StatusId": 1,
+      "DueDate": "2026-03-19"
+    }
+  ]
+}
